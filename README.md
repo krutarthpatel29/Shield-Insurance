@@ -1,23 +1,25 @@
-# Shield Insurance – Performance Analysis Dashboard
+# Shield Insurance | Power BI Performance Analysis Dashboard
 
-## Project Overview
+An interactive Power BI dashboard designed to analyse insurance business performance, customer behaviour, revenue trends and sales-channel effectiveness.
 
-An interactive Power BI dashboard developed to analyse the business performance of Shield Insurance, a fictional insurance company operating across multiple cities in India.
-
-The dashboard helps business stakeholders understand revenue performance, customer trends, policy performance and sales-channel effectiveness through interactive visualisations and key performance indicators (KPIs).
-
-**Project type:** Internship project  
+**Project Type:** Internship / Portfolio Project  
 **Role:** Data Analyst Intern  
 **Organisation:** AtliQ Technologies – Codebasics Bootcamp 4.0  
-**Analysis period:** November 2022 – April 2023
+**Analysis Period:** November 2022 – April 2023
+
+---
 
 ## Live Dashboard
 
-[**Explore the Interactive Power BI Dashboard**](https://app.powerbi.com/view?r=eyJrIjoiN2ZkMzdjODktNDMyMS00Y2MzLWFlNGUtOGFlMWUwOTE5OGZjIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)
+Explore the interactive Power BI dashboard:
 
-## Business Background
+[**View Live Power BI Dashboard**](https://app.powerbi.com/view?r=eyJrIjoiN2ZkMzdjODktNDMyMS00Y2MzLWFlNGUtOGFlMWUwOTE5OGZjIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)
 
-Shield Insurance operates across five Indian cities:
+---
+
+## 1. Business Background
+
+Shield Insurance is a fictional insurance company operating across five cities in India:
 
 - Mumbai
 - Delhi NCR
@@ -25,66 +27,104 @@ Shield Insurance operates across five Indian cities:
 - Hyderabad
 - Indore
 
-The company offers nine insurance policies through four sales channels:
+The company offers nine different insurance policies through four sales channels:
 
 - Offline Agents
 - Offline Direct Sales
 - Online Apps
 - Online Websites
 
-The objective of this project was to analyse business performance and identify useful insights that could support management decisions.
+The objective of this project was to analyse business performance and provide meaningful insights to support data-driven decision-making.
 
-## Project Objectives
+## 2. Business Problem
 
-The dashboard was designed to answer important business questions:
+Insurance businesses need to understand how revenue, customer acquisition, policy performance and sales channels contribute to overall business performance.
+
+This project uses Power BI to provide an interactive view of key business metrics and help stakeholders identify performance trends and areas requiring attention.
+
+## 3. Project Objectives
+
+The dashboard was developed to answer the following business questions:
 
 1. How are revenue and customer numbers changing over time?
-2. Which cities contribute the most revenue?
-3. Which age groups generate the highest revenue?
+2. Which cities generate the highest revenue?
+3. Which age groups contribute the most revenue?
 4. Which sales channels perform best?
-5. Which insurance policies contribute the most revenue?
-6. How do customer settlement rates vary across different segments?
+5. Which insurance policies generate the highest revenue?
+6. How does settlement performance vary across customer segments?
 
-## Dashboard Pages
+## 4. Dashboard Pages
 
-### 1. Home Page
-Provides navigation to the different dashboard sections.
+### Home Page
+Provides an overview and navigation to the different dashboard sections.
 
-### 2. General Analysis
+### General Analysis
 - Overall revenue and customer performance
 - Monthly revenue trends
 - Monthly customer trends
 - City-wise performance
 
-### 3. Sales Mode Analysis
+### Sales Mode Analysis
 - Revenue by sales channel
 - Customer distribution by sales channel
-- Comparison of offline and online channels
+- Comparison of online and offline channels
 
-### 4. Age Group Analysis
+### Age Group Analysis
 - Revenue contribution by age group
 - Customer distribution by age group
 - Comparison of customer segments
 
-## Key Business Insights
+## 5. Dashboard Screenshots
 
-- **Age Group Performance:** Adults aged 31–40 contribute the highest revenue, followed closely by seniors aged 65+. The 18–24 age group contributes the least revenue.
-- **City Performance:** Delhi NCR leads in revenue and customer base, while Mumbai and Hyderabad are also important markets.
-- **Sales Channel Performance:** Offline agents are the most preferred sales channel. Online channels represent an area worth investigating for further growth.
-- **Settlement Performance:** The senior age group has the highest settlement rate among the analysed age groups.
-- **Policy Performance:** Policy POL2005HEL generates the highest revenue among the policies analysed.
+> Replace the example filenames below with the exact image filenames in your repository.
 
-## Business Recommendations
+### Home Page
+![Shield Insurance Home Page](Home.png)
+
+### General Analysis
+![General Analysis](General%20Analysis.png)
+
+### Sales Mode Analysis
+![Sales Mode Analysis](Sales%20Mode%20Analysis.png)
+
+### Age Group Analysis
+![Age Group Analysis](Age%20Group%20Analysis.png)
+
+---
+
+## 6. Key Business Insights
+
+**1. Age Group Performance**
+
+Customers aged 31–40 contribute the highest revenue, followed closely by customers aged 65+. The 18–24 age group contributes the least revenue.
+
+**2. City Performance**
+
+Delhi NCR leads in revenue and customer base. Mumbai and Hyderabad are also important markets.
+
+**3. Sales Channel Performance**
+
+Offline agents are the most preferred sales channel. Online channels represent an opportunity for further investigation and improvement.
+
+**4. Settlement Performance**
+
+The senior age group has the highest settlement rate among the analysed age groups.
+
+**5. Policy Performance**
+
+Policy POL2005HEL generates the highest revenue among the policies analysed.
+
+## 7. Business Recommendations
 
 Based on the dashboard findings:
 
-1. **Customer Segmentation:** Develop targeted marketing campaigns for the 31–40 age group, which contributes the highest revenue.
-2. **City-Level Strategy:** Study the business practices behind Delhi NCR's performance and evaluate opportunities in other cities.
-3. **Digital Channel Development:** Investigate ways to improve customer experience and engagement across online sales channels.
-4. **Customer Support:** Review settlement performance across age groups to identify areas where customer support can be improved.
-5. **Policy Strategy:** Investigate the factors behind POL2005HEL's revenue performance and evaluate whether successful approaches can be applied to other policies.
+- **Customer Segmentation:** Develop targeted marketing campaigns for the 31–40 age group.
+- **City-Level Strategy:** Study the factors behind Delhi NCR's performance and evaluate opportunities in other cities.
+- **Digital Channel Development:** Investigate ways to improve customer experience across online sales channels.
+- **Customer Support:** Review settlement performance across age groups to identify potential service improvements.
+- **Policy Strategy:** Investigate the factors contributing to POL2005HEL's revenue performance.
 
-## Tools and Technologies
+## 8. Tools and Technologies
 
 | Technology | Purpose |
 |---|---|
@@ -93,32 +133,38 @@ Based on the dashboard findings:
 | DAX | Measures, calculations and KPIs |
 | Microsoft PowerPoint | Presentation of business insights |
 
-## Skills Demonstrated
+## 9. Skills Demonstrated
 
 - Business Intelligence and Data Analysis
-- Interactive Dashboard Development
+- Power BI Dashboard Development
 - Data Cleaning and Transformation
-- DAX Measures and KPI Development
+- Data Modelling and DAX
+- KPI Development
 - Business Performance Analysis
 - Data Visualisation
-- Insight Communication
+- Business Insights and Recommendations
 
-## Project Deliverables
+## 10. Project Deliverables
 
 - Interactive Power BI dashboard
-- Business performance analysis
-- Customer and revenue segmentation
-- Sales-channel analysis
+- Revenue and customer performance analysis
+- City and age-group segmentation
+- Sales-channel performance analysis
 - Business insights and recommendations
+- Dashboard presentation
 
-## Conclusion
+## 11. Conclusion
 
-This project demonstrates how Power BI can be used to transform insurance business data into interactive reports and meaningful business insights.
+This project demonstrates how Power BI can transform business data into interactive reports and meaningful insights.
 
-The analysis provides stakeholders with a clearer understanding of revenue trends, customer segments, city performance and sales-channel effectiveness.
+The dashboard provides a structured view of revenue trends, customer segments, city performance, policy performance and sales-channel effectiveness.
+
+It highlights how business intelligence and data visualisation can support better business understanding and decision-making.
 
 ---
 
-**Project Repository:** [Shield Insurance – GitHub](https://github.com/krutarthpatel29/Shield-Insurance)
+## Project Repository
 
-*This project was completed as part of my internship/bootcamp learning experience. It is an analytical portfolio project, not a paid client engagement.*
+[Shield Insurance – GitHub Repository](https://github.com/krutarthpatel29/Shield-Insurance)
+
+**Note:** This project was completed as part of my Data Analyst Internship / Codebasics Bootcamp learning experience. It is presented as a portfolio project and not as a paid client engagement.
